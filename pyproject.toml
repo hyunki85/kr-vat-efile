@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "krvat"
+dynamic = ["version"]
+description = "국세청 홈택스 부가가치세 파일변환신고 파일을 만들고 읽고 검사하는 도구 (에이전트용 JSON CLI·MCP 서버)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["부가가치세", "홈택스", "전자신고", "korea", "vat", "tax", "mcp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Natural Language :: Korean",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Typing :: Typed",
+]
+
+[project.scripts]
+krvat = "krvat.cli:main"
+
+[tool.hatch.version]
+path = "src/krvat/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/krvat"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "examples", "tools", "AGENTS.md", "README.en.md", "CONTRIBUTING.md", "CHANGELOG.md"]
+
+# 이것이 없으면 `uvx --from <폴더>` 가 소스만 바뀌었을 때 예전에 만든 것을 그대로 쓴다
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "src/krvat/**/*" }]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 160

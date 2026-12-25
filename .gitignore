@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+out/
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+# 국세청 원본과 실제 신고 자료는 올리지 않는다
+spec/
+private/
+*.10[1-6]

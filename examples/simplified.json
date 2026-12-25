@@ -1,0 +1,93 @@
+{
+  "taxpayer_type": "simplified",
+  "taxpayer": {
+    "business_no": "000-00-00015",
+    "owner_id_no": "000000-0000000",
+    "entity": "individual",
+    "trade_name": "예제분식",
+    "owner_name": "홍길동",
+    "business_address": "서울특별시 중구 예제로 1",
+    "business_phone": "02-000-0000",
+    "business_type": "음식",
+    "business_item": "분식",
+    "industry_code": "552101",
+    "hometax_id": "exampleid"
+  },
+  "period": {
+    "year": 2026
+  },
+  "written_on": "2027-01-20",
+  "sales": {
+    "by_industry": [
+      {
+        "business_type": "음식",
+        "business_item": "분식",
+        "industry_code": "552101",
+        "value_added_rate": 15,
+        "card_cash_gross": 56000000,
+        "other_gross": 40000000
+      }
+    ],
+    "card_cash": {
+      "gross": {
+        "card": 50000000,
+        "cash_receipt": 6000000
+      }
+    }
+  },
+  "purchases": {
+    "tax_invoices": {
+      "electronic": {
+        "partners": 4,
+        "count": 36,
+        "supply": 14000000,
+        "tax": 1400000
+      },
+      "paper": [
+        {
+          "business_no": "000-00-00029",
+          "name": "예제설비",
+          "count": 1,
+          "supply": 600000,
+          "tax": 60000
+        }
+      ]
+    },
+    "cards": {
+      "business_card": {
+        "count": 60,
+        "supply": 3000000,
+        "tax": 300000
+      },
+      "cash_receipt": {
+        "count": 5,
+        "supply": 200000,
+        "tax": 20000
+      }
+    }
+  },
+  "credits": {
+    "efiling": true,
+    "card_sales": 728000
+  },
+  "prepaid": {
+    "preliminary_notice": 500000
+  },
+  "premises": {
+    "owned": false,
+    "floors_above": 1,
+    "floor_area_m2": 33,
+    "total_area_m2": 33,
+    "tables": 6,
+    "chairs": 24,
+    "employees": 1,
+    "monthly_thousand_won": {
+      "deposit": 10000,
+      "rent": 900,
+      "electricity_gas": 300,
+      "water": 40,
+      "labor": 1500,
+      "other": 100
+    }
+  }
+}

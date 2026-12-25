@@ -1,0 +1,134 @@
+{
+  "taxpayer": {
+    "business_no": "000-00-00015",
+    "owner_id_no": "000000-0000000",
+    "entity": "individual",
+    "trade_name": "예제식당",
+    "owner_name": "홍길동",
+    "business_address": "서울특별시 중구 예제로 1",
+    "business_phone": "02-000-0000",
+    "business_type": "음식",
+    "business_item": "한식",
+    "industry_code": "552101",
+    "hometax_id": "exampleid"
+  },
+  "period": {
+    "year": 2026,
+    "half": 2,
+    "stage": "final"
+  },
+  "written_on": "2027-01-20",
+  "sales": {
+    "tax_invoices": {
+      "electronic": {
+        "partners": 2,
+        "count": 4,
+        "supply": 3000000,
+        "tax": 300000
+      }
+    },
+    "card_cash": {
+      "supply": 150000000,
+      "tax": 15000000,
+      "gross": {
+        "card": 154000000,
+        "cash_receipt": 11000000
+      }
+    },
+    "other": {
+      "supply": 2000000,
+      "tax": 200000
+    }
+  },
+  "purchases": {
+    "tax_invoices": {
+      "electronic": {
+        "partners": 12,
+        "count": 60,
+        "supply": 40000000,
+        "tax": 4000000
+      },
+      "paper": [
+        {
+          "business_no": "000-00-00029",
+          "name": "예제설비",
+          "count": 1,
+          "supply": 500000,
+          "tax": 50000
+        }
+      ]
+    },
+    "fixed_assets": {
+      "machinery": {
+        "count": 1,
+        "supply": 5000000,
+        "tax": 500000
+      }
+    },
+    "non_deductible": [
+      {
+        "reason": "04",
+        "count": 1,
+        "supply": 300000,
+        "tax": 30000
+      }
+    ],
+    "cards": {
+      "business_card": {
+        "count": 85,
+        "supply": 6000000,
+        "tax": 600000
+      },
+      "cash_receipt": {
+        "count": 7,
+        "supply": 400000,
+        "tax": 40000
+      }
+    },
+    "deemed_input": {
+      "rate": "9/109",
+      "by_invoice": {
+        "partners": 5,
+        "count": 48,
+        "amount": 32700000
+      },
+      "sales_base": {
+        "preliminary": 0,
+        "final": 155000000
+      }
+    }
+  },
+  "exempt_invoices": {
+    "purchases": {
+      "electronic": {
+        "partners": 5,
+        "count": 48,
+        "amount": 32700000
+      }
+    }
+  },
+  "credits": {
+    "efiling": true,
+    "card_sales": 2145000
+  },
+  "prepaid": {
+    "preliminary_notice": 1500000
+  },
+  "premises": {
+    "owned": false,
+    "floors_above": 1,
+    "floor_area_m2": 66,
+    "total_area_m2": 66,
+    "tables": 12,
+    "chairs": 48,
+    "employees": 2,
+    "monthly_thousand_won": {
+      "deposit": 30000,
+      "rent": 1800,
+      "electricity_gas": 600,
+      "water": 80,
+      "labor": 4500,
+      "other": 300
+    }
+  }
+}
